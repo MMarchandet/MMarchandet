@@ -1,6 +1,6 @@
 # Hola, soy Moises Marchandet 👋
 
-**Analista de Datos y Desarrollador de Software** · Puerto Ordaz, Venezuela
+**Analista de Datos y Desarrollador de Software**
 
 Estudiante de Ingeniería de Sistemas (IUPSM). Lidero operaciones de soporte, automatizo reportes comerciales con Python y APIs, y desarrollo aplicaciones web y de datos.
 
