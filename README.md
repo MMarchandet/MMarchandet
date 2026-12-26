@@ -9,7 +9,7 @@ Estudiante de Ingeniería de Sistemas (IUPSM). Lidero operaciones de soporte, au
 - **Datos:** Python · pandas · NumPy · matplotlib · SQL (PostgreSQL) · Excel · APIs REST
 - **Desarrollo:** TypeScript · Next.js · React · NestJS · FastAPI · Prisma · Docker · Git · GitHub Actions
 - **Pruebas:** Pytest · Vitest · Playwright
-- **Gestión:** Scrum · OKR
+- **Gestión:** Scrum · OKR · KPIs
 
 ## 🚀 En qué trabajo
 
